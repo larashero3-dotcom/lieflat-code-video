@@ -10,3 +10,9 @@ The project license covers the project-authored code, not third-party dependenci
 - **TypeScript, tsx, type definitions and transitive dependencies**: see their installed license and notice files.
 
 获得本项目的商业授权，不等于同时获得第三方软件、字体、音乐或品牌所需的授权。起步示例不附带配乐；请使用自己有权使用的音频。
+
+## Added public skeleton
+
+The selected skeleton, moves, fillers, craft guides and verification logic are from the project owner's lieflat-code-video-full repository at e27e6901bcda0a02690ad4ca11f8cf0d76b3f3f8; provenance and compatibility changes are listed in ADDITIONS.md. Existing repository licensing remains in force.
+
+The skeleton additionally uses @remotion/google-fonts and @remotion/motion-blur, pinned to 4.0.538. Remotion and each font retain their own licenses; no font source files or music are redistributed in this addition. The optional Python verifier uses NumPy (BSD) and Pillow (HPND).

@@ -11,7 +11,8 @@ export const content = {
   followup: 'Ask about any meeting…',
   reelLead: 'One place for your',
   reelWords: ['meetings', 'notes', 'decisions'] as [string, string, string],
-  // Place your own licensed audio in public/, then set its filename here. null = silent.
+  // Place your own licensed audio in public/, then set its filename here. null = unfinished audio. Set silenceReason only when the user requests silence.
   musicFile: null as string | null,
   musicVolume: 0.22,
+  silenceReason: '',
 };

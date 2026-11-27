@@ -9,7 +9,10 @@
     "still": "remotion still src/index.ts Film out/still.png --frame=180 --scale=0.5 --props=preview-props.json",
     "preview": "remotion render src/index.ts Film out/preview.mp4 --scale=0.5 --props=preview-props.json --codec=h264 --crf=23",
     "render": "remotion render src/index.ts Film out/film.mp4 --codec=h264 --crf=17",
-    "test": "tsx --test scripts/*.test.ts"
+    "test": "tsx --test scripts/*.test.ts",
+    "verify:audio": "node scripts/verify_audio.mjs",
+    "prerender": "tsx scripts/check.ts",
+    "postrender": "node scripts/verify-delivery.mjs"
   },
   "dependencies": {
     "@fontsource/inter": "5.3.0",

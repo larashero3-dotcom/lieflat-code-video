@@ -12,13 +12,23 @@ A Claude Code skill built with Remotion + React, bringing camera movement, produ
 
 </div>
 
-**Website & commercial licenses:** [lieflat.work · Lieflat Code Video](https://lieflat.work/skills/code-video/)
+**Buy the full package & commercial licenses:** [lieflat.work · Lieflat Code Video](https://lieflat.work/skills/code-video/)
+
+For more templates, the complete production resources and commercial use, **[purchase the full package and the appropriate commercial license on lieflat.work](https://lieflat.work/skills/code-video/)**. This repository provides a public selection; the full template library is sold separately.
 
 [![Watch the lieflat code video showreel](assets/showreel.gif)](assets/showreel.mp4)
 
 **[▶ Watch the full showreel · 55 seconds, with sound](assets/showreel.mp4)**
 
 Four products, four visual directions. The preview above uses excerpts from the full film.
+
+## Added public production resources
+
+This release adds the existing UI craft guide, four rhythm schemes, a runnable compositional skeleton, cross-shot transitions, nine reusable action components and rendered-frame verification.
+
+Start with [skeleton/README.md](skeleton/README.md), then run `node skeleton/new.mjs <empty-project-directory>`. Supply the user's own product content and assets. The original starter remains available. Full example-film projects and Lieflat Charts captures are not included in this addition.
+
+See [ADDITIONS.md](ADDITIONS.md) for scope and provenance.
 
 ## See the motion before choosing the shot
 
@@ -134,7 +144,7 @@ The output is `starter/out/film.mp4`: **1080p, 30 fps, H.264, with motion blur e
 | Camera, typography and spring animation | `starter/src/kit/` |
 | Work with a coding assistant | Read [SKILL.md](SKILL.md) |
 
-The example is silent by default. You can add your own licensed music; Chinese text also needs an appropriate font. Timeline checks do not replace visual review: inspect readability and scene handoffs after changing the content. Sound, storyboarding and product assets still determine the finished quality.
+The unconfigured example is a silent draft. Add licensed music before promotional delivery; Chinese text also needs an appropriate font. Timeline checks do not replace visual review: inspect readability and scene handoffs after changing the content. Sound, storyboarding and product assets still determine the finished quality.
 
 ### Included
 
@@ -150,14 +160,16 @@ LICENSE.md             Project code license
 USAGE.md               Scope and commercial licensing
 ```
 
-This release includes the code needed to produce the standalone starter example. Full case-study projects, the complete motion and fragment libraries, automated capture, rendered-film verification and advanced audio mixing are not included. You can extend the starter with your own scenes. The main showreel demonstrates the full production workflow; changing a product name alone will not reproduce those films.
+This release includes the code needed to produce the standalone starter example. The skeleton, selected motion components, craft references and rendered-film verification are included. Full case-study projects, the remaining motion and fragment libraries, automated capture and advanced audio mixing are not included. You can extend the starter with your own scenes. The main showreel demonstrates the full production workflow; changing a product name alone will not reproduce those films.
 
 ## Noncommercial use & commercial licensing
 
-The Lens demonstration code, starter project and production guide are available under the **[PolyForm Noncommercial License 1.0.0](LICENSE.md)**. Personal learning, experimentation and other permitted noncommercial uses are welcome. Commercial use outside that license requires a separate written license; see the options on lieflat.work below.
+The project-authored Lens, starter, skeleton, motion components, scripts and Skill guide are available under the **[PolyForm Noncommercial License 1.0.0](LICENSE.md)**. Personal learning, experimentation and other permitted noncommercial uses are welcome. Commercial use outside that license requires a separate written license; see the options on lieflat.work below.
 
 The showreel and images are provided for viewing and reference. The software license does not grant reuse rights to the music, fonts, product branding or other third-party material shown in them. See [usage and licensing](USAGE.md) for the scope.
 
 For commercial production, client work or integration into a paid product or service, [choose and purchase the appropriate license on lieflat.work](https://lieflat.work/skills/code-video/#pricing). For a use outside the listed license scopes, contact **[larashero3@gmail.com](mailto:larashero3@gmail.com)**.
 
 This project is described as a **noncommercial public preview / source-available release**, rather than OSI open source: the [Open Source Definition](https://opensource.org/osd) requires permission for commercial use.
+
+Promotional films include music by default; narration is optional. Configure sound before final export: [audio setup and verification](references/sound.md).

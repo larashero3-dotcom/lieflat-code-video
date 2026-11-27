@@ -12,13 +12,25 @@
 
 </div>
 
-**官网与商业授权：** [lieflat.work · Lieflat Code Video](https://lieflat.work/skills/code-video/)
+**完整版及商业授权购买：** [lieflat.work · Lieflat Code Video](https://lieflat.work/skills/code-video/)
+
+想体验更多模板、完整制作资源或用于商业项目，请到 **[lieflat.work 购买完整版及适用的商业授权](https://lieflat.work/skills/code-video/)**。本仓库提供公开精选资源；完整版模板库另行购买。
 
 [![点击观看 lieflat code video 作品合集](assets/showreel.gif)](assets/showreel.mp4)
 
 **[▶ 观看完整作品合集 · 约 55 秒，含声音](assets/showreel.mp4)**
 
 四个产品，四种视觉表达。上方 GIF 为完整视频的片段节选。
+
+## 新增：通用制作资源
+
+公开版补充了完整版现有的 UI 拍摄规范、四类节奏参考、可运行镜头骨架、跨镜头衔接引擎、9 个动作组件和成片像素检查。
+
+从 [skeleton/README.md](skeleton/README.md) 开始；用 `node skeleton/new.mjs <空项目目录>` 创建独立项目。组件使用用户产品的内容和素材。原有 starter 继续保留，完整样片源码和 Lieflat Charts 图表素材不包含在本次补充中。
+
+范围及来源见 [ADDITIONS.md](ADDITIONS.md)。
+
+宣传片默认需要配乐，旁白按需；请先配置声音，再导出成片。[声音接入及验收](references/sound.md)。
 
 ## 先看镜头怎么动，再决定怎么拍
 
@@ -150,11 +162,11 @@ LICENSE.md             项目代码许可
 USAGE.md               使用范围与商业授权
 ```
 
-这个版本公开了独立完成起步示例所需的代码。完整案例工程、完整动作与片段库、自动抓取、成片自动验收和高级混音流程暂不包含；你可以在现有工程上继续编写自己的场景。上方作品合集展示的是完整制作流程的成果，不能只改产品名就原样复现。
+这个版本公开了独立完成起步示例所需的代码。本次已补充镜头骨架、精选动作组件、拍摄与节奏规范、成片自动验收；完整案例工程、其余动作与片段库、自动抓取和高级混音流程暂不包含；你可以在现有工程上继续编写自己的场景。上方作品合集展示的是完整制作流程的成果，不能只改产品名就原样复现。
 
 ## 非商业使用与商业授权
 
-Lens 演示代码、起步工程及制作指南采用 **[PolyForm Noncommercial License 1.0.0](LICENSE.md)**。欢迎个人学习、实验，以及许可允许的其他非商业用途。超出该许可范围的商业使用，需要另行取得书面授权；购买方式见下方官网链接。
+Lens、起步工程、镜头骨架、动作组件、脚本中的项目自身代码及 Skill 制作指南采用 **[PolyForm Noncommercial License 1.0.0](LICENSE.md)**。欢迎个人学习、实验，以及许可允许的其他非商业用途。超出该许可范围的商业使用，需要另行取得书面授权；购买方式见下方官网链接。
 
 视频和图片用于观看与参考；软件许可不授予其中音乐、字体、产品品牌及其他第三方素材的复用权。具体范围见[使用与授权说明](USAGE.md)。
 

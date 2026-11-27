@@ -47,7 +47,7 @@ npm run render
 
 ## Sound & fonts / 声音与字体
 
-The example is **silent by default**. To add your own licensed music, place a file such as `music.mp3` in `public/`, set `musicFile: 'music.mp3'` in `src/content.ts`, then render again. `musicVolume` controls gain, with short fades at the beginning and end. Choose a track long enough for the film. Automatic beat detection, event-based sound design and mixing are not included.
+The bundled example has no music asset and is an **unfinished silent draft** until you configure audio. To add your own licensed music, place a file such as `music.mp3` in `public/`, set `musicFile: 'music.mp3'` in `src/content.ts`, then render again. `musicVolume` controls gain, with short fades at the beginning and end. Choose a track long enough for the film. Automatic beat detection, event-based sound design and mixing are not included.
 
 示例**默认无声**。把你有权使用的音乐放到 `public/music.mp3`，在 `src/content.ts` 设置 `musicFile: 'music.mp3'`，即可在导出时加入。`musicVolume` 控制音量，已带首尾短淡变。音乐应覆盖影片时长；自动测节拍、事件音效编排和混音不包含在本起步工程中。
 
@@ -68,3 +68,7 @@ The lockfile fixes dependency versions. `package.json` overrides the transitive 
 依赖版本已锁定。为修复安全问题，`package.json` 将间接依赖 `zod` 固定为 4.6.7；Remotion 4.0.538 可能提示它原本要求 4.5.4。在上游更新包含修复之前，请保留此覆盖设置；更改依赖后应重新检查并导出验证。
 
 License: [PolyForm Noncommercial 1.0.0](LICENSE.md). Commercial licensing: [larashero3@gmail.com](mailto:larashero3@gmail.com). Dependencies retain their own licenses; see [third-party notices](THIRD_PARTY_NOTICES.md).
+
+## Audio delivery
+
+Promotional films require music by default; no music is bundled. Set `musicFile` and `musicVolume` in `src/content.ts` and put licensed audio in `public/` before running `npm run check`. `npm run render` runs configuration checks before rendering and audio checks afterward. You can also run `npm run verify:audio -- out/film.mp4`; listen to the export. Narration is optional. Only for user-requested silence, set `silenceReason` and pass `--allow-silent` to the audio verifier.

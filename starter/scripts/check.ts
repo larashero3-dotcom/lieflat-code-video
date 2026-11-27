@@ -3,6 +3,9 @@
  * Run: npm run check        (exit code 1 if any FAIL)
  * These are timing heuristics for this starter, not a substitute for visual review.
  */
+import {content} from '../src/content';
+import {existsSync} from 'node:fs';
+import path from 'node:path';
 import {film, PROMPT, CLICK} from '../src/film';
 import type {Ev, Section} from '../src/kit/timeline';
 
@@ -17,6 +20,8 @@ const T = film.transitions;
 const E = film.events;
 const len = (s: Section) => s.to - s.from;
 const sec = (f: number) => (f / fps).toFixed(2) + 's';
+
+add('Music configured', !!content.silenceReason.trim() || !!(content.musicFile && content.musicVolume > 0 && existsSync(path.join('public', content.musicFile))), content.musicFile ?? 'missing', 'audible music or user-requested silence', 'Add musicFile in src/content.ts; run npm run verify:audio after rendering.');
 
 add('Prompt completes before send', PROMPT.end <= CLICK, `${PROMPT.end.toFixed(1)} ≤ ${CLICK}`, 'typing end ≤ click', 'Shorten content.prompt or move CLICK and the following events later.');
 
