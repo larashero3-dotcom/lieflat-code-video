@@ -53,16 +53,15 @@ add('No overlong holds', long.length ? 'WARN' : 'PASS', long.map((s) => `${name(
 
 // 3. contrast between slot lengths
 const body = S.filter((s) => s.role !== 'close');
-const lens = body.map((s) => F.fr(s.slot.dur)); // exact (unrounded) lengths
-const ratio = Math.max(...lens) / Math.max(1, Math.min(...lens));
-add('Longest : shortest slot', ratio >= 6 ? 'PASS' : ratio >= 3 ? 'WARN' : 'FAIL', `${ratio.toFixed(1)} : 1`, '≥ 6 : 1', 'Make the work slot long (5–9 s) and bridges short (0.7–1.5 s).');
+// Duration contrast is a prompt for review, not a quota: padding creates semantic holds.
+// The checker cannot see whether meaningful actions continue within a long slot.
 let metro = '';
 for (let i = 2; i < body.length; i++) {
   const t = [F.fr(body[i - 2].slot.dur), F.fr(body[i - 1].slot.dur), F.fr(body[i].slot.dur)];
   const m = (t[0] + t[1] + t[2]) / 3;
   if (t.every((x) => Math.abs(x - m) / m <= 0.15)) metro += `${i - 2}–${i} `;
 }
-add('No 3 equal slots in a row (close excluded)', metro ? 'FAIL' : 'PASS', metro || 'none', 'none', 'Vary neighbouring slot lengths by more than 15 %.');
+add('Review 3 near-equal slots (close excluded)', metro ? 'WARN' : 'PASS', metro || 'none', 'review', 'Check whether meaningful actions and musical accents vary; equal slot lengths can still work when the internal rhythm differs.');
 
 // 4. transitions
 const T = S.slice(1);

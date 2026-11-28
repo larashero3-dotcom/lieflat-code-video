@@ -1,6 +1,7 @@
 # Rhythm templates (30 s versions; scale proportionally)
 
 Pick one, then adapt. Keep the *contrast* (long vs short, dense vs breath) even when you change lengths.
+Duration contrast is a creative guide, not a minimum ratio. Never extend a finished action just to satisfy a timing pattern. Mark each meaningful event and its reading hold; trim loops and tails that add no new information. See `../SKILL.md` §§3b–3c for complete shots and boundary review.
 In skeleton projects, map it to `src/film.config.tsx` slots; the small starter uses `src/film.ts` sections. Beat values assume ~120 BPM (beat = 15 f at 30 fps).
 
 ## A — One-shot morph tour (Shotbase, Good Tape, Tim)
@@ -55,5 +56,4 @@ For premium developer tools / dark products. Few cuts, all motivated.
 | payoff | proof | mid | 3–4 | back to macro |
 | end | end | still | 4–6 | blur-to-sharp wordmark + one light sweep |
 Rules: one material and one camera language; one move per shot under 250 px/s; spotlight to pure black; DOF band ≤ 15 % H.
-Note: section ratio here is low (~3:1) — the contrast lives inside shots (typing speed, reveal density). The
-checker's ratio rule may need a justified WARN; say so explicitly.
+Note: section ratio here is low (~3:1) — the contrast lives inside shots (typing speed, reveal density). An even slot-length ratio can be right when meaningful actions and internal pacing provide the contrast.

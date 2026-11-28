@@ -46,7 +46,21 @@ The engine supplies carry/follow/shrink/push transitions, continuous cursors and
 
 Examples demonstrate craft. For a real product, rebuild its own UI from screenshots, use its brand and output, and keep stylisation outside the product interface. Do not copy an example film as the new film. Neutral defaults only make the components runnable; replace them for the user's product. Module indexes: `moves/README.md`, `skeleton/fillers/README.md`.
 
-## 3b. Plan and include sound
+## 3b. Build complete shots and design every join
+
+Treat each slot as a complete shot: one designed composition, the product-specific UI or content, a sequence of meaningful state changes, and a defined entry and exit state. A move or filler supplies a mechanism; its default screen and duration are not a finished shot for a different product. Adapt the available modules where they fit, or build a product-specific fragment. Do not assemble a film by listing unrelated move IDs in consecutive slots.
+
+Before rendering, write one join line for every adjacent pair: the outgoing object, word, cursor or camera target; its position, size, state and motion direction at the boundary; the corresponding incoming element and geometry; the transition window or motivated cut; and the sound cue. Set the `enter` anchors or cursor tracks to match that plan. A shared palette, background field or list of slot names alone does not make a join continuous. If the next shot has no visual carrier, reorder the shots, create a bridging action, or use a cut whose story and beat justify it.
+
+Preview the last ~0.5 s of one shot with the first ~0.5 s of the next at normal speed, then step through frames. Check that the subject, motion direction and camera axis remain intelligible, and that any sound hit lands on the visible action. Review every join, not only isolated keyframes.
+
+## 3c. Time meaningful actions, not moving pixels
+
+For each shot, mark input, response, reveal and result frames, plus the final meaningful event and the reading hold. A drifting camera, looping cards or pulsing light still counts as a semantic hold when the viewer learns nothing new. As an editing starting point, a short readable result may need about 0.3–0.6 s before the next action; allow more when the actual words or reveal need it. Trim empty lead-ins, repeated cycles and tails before speeding up the whole film. Preserve acceleration, landing and a deliberate breath where the story needs one.
+
+Vary density and musical accents without padding a shot to meet a longest-to-shortest ratio. A longer shot earns its duration through several meaningful actions or necessary reading time. Review once muted for information flow and once with music for rhythm. The automated freeze and cadence checks cannot detect semantic holds or prove that adjacent shots feel connected.
+
+## 3d. Plan and include sound
 
 Promotional films include suitable background music by default; add sound effects where they support actions. Human narration is optional, based on the story. Deliver a silent final only when the user explicitly requests it. Read `references/sound.md` for sources, soundtrack setup and delivery checks. Choose music early enough to inform the rhythm. If no usable music is available, obtain a track or disclose the missing audio and label the output as an unfinished preview.
 

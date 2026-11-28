@@ -87,10 +87,12 @@ Optional `lens: string[]` per slot names moves from the camera-language referenc
 
 ## `npm run check`
 Slot table, then: slot ≥ 0.5 s · move not cut below 60 % of its natural length (`durOf(props)` when it depends on
-props) · no overlong holds · longest : shortest ≥ 6 : 1 (FAIL < 3) · no 3 near-equal slots in a row (close excluded) ·
+props) · no overlong holds · near-equal slot lengths flagged for review (not a duration-ratio quota) ·
 ≥ 1 carry · ≥ 60 % non-cuts · cuts name a motive · carry/shrink/push anchors resolve · follow has a cursor on both
 sides · boundaries on the half-beat grid · clicks/lands on the grid · opens on a hook · close ≥ 3 s · fill suits role ·
 length within `maxSeconds` if set (no default cap) · ≥ 2 sound events per slot.
+
+The checker only sees config and pixels. Before delivery, use the complete-shot, join and meaningful-event review in `../SKILL.md` §§3b–3c. Camera drift and looping movement can pass a freeze check while the story has stopped progressing. Do not lengthen a slot to satisfy a ratio; review its actual actions and reading time.
 
 ## Rendered-frame checks and sound
 
